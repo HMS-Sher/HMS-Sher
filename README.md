@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Hafiz Muhammad Masam 👋
 
-<!--
-**HMS-Sher/HMS-Sher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full-Stack Web & Mobile Application Developer
 
-Here are some ideas to get you started:
+BSCS student passionate about building scalable full-stack web applications and cross-platform mobile apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Skills
+
+- **Frontend:** React.js, Tailwind CSS, HTML5, CSS3, JavaScript (ES6+)
+- **Backend & Database:** Node.js, Express.js, MongoDB, REST APIs
+- **Mobile Development:** Flutter, Android Studio
+- **Tools & Platforms:** Git, GitHub, Cloudinary, Canva, VS Code
+
+---
+
+### 📊 GitHub Stats
+
+![HMS-Sher's GitHub stats](https://github-readme-stats.vercel.app/api?username=HMS-Sher&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HMS-Sher&layout=compact&theme=tokyonight)
+
+---
+
+📫 **Connect with me:** [Email](hafizmessam@gmail.com)
